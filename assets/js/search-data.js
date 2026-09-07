@@ -11,7 +11,7 @@ ninja.data = [{
     },
   },{id: "nav-publications",
           title: "Publications",
-          description: "",
+          description: "Publications on hyperbolic PDE control, backstepping, Markov-jumping systems, neural operators, and intelligent transportation systems.",
           section: "Navigation",
           handler: () => {
             window.location.href = "/publications/";
@@ -91,8 +91,8 @@ ninja.data = [{
           section: "News",},{id: "news-our-paper-robust-stabilization-of-linear-markov-jumping-hyperbolic-pdes-with-boundary-input-delay-has-been-posted-on-arxiv",
           title: 'Our paper “Robust Stabilization of Linear Markov-Jumping Hyperbolic PDEs with Boundary Input Delay”...',
           description: "",
-          section: "News",},{id: "news-i-have-been-awarded-the-intr-outstanding-graduate-award-phd-in-rcognition-of-outstanding-academic-performance-remarkable-research-contributions-and-positive-engagement-in-the-academic-community-during-the-study-at-the-hong-kong-university-of-science-and-technology-guangzhou",
-          title: 'I have been awarded the INTR Outstanding Graduate Award(PhD) in rcognition of outstanding...',
+          section: "News",},{id: "news-i-have-been-awarded-the-intr-outstanding-graduate-award-phd-in-recognition-of-outstanding-academic-performance-remarkable-research-contributions-and-positive-engagement-in-the-academic-community-during-the-study-at-the-hong-kong-university-of-science-and-technology-guangzhou",
+          title: 'I have been awarded the INTR Outstanding Graduate Award(PhD) in recognition of outstanding...',
           description: "",
           section: "News",},{
         id: 'social-email',
@@ -113,7 +113,7 @@ ninja.data = [{
         title: 'Google Scholar',
         section: 'Socials',
         handler: () => {
-          window.open("https://scholar.google.com/citations?user=w81fnD4AAAAJ&hl", "_blank");
+          window.open("https://scholar.google.com/citations?user=w81fnD4AAAAJ", "_blank");
         },
       },{
       id: 'light-theme',
