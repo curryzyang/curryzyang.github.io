@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-I have been awarded the **INTR Outstanding Graduate Award(PhD)** in rcognition of outstanding academic performance , remarkable research contributions, and positive engagement in the academic community during the study at The Hong Kong University of Science and Technology(Guangzhou).
+I have been awarded the **INTR Outstanding Graduate Award(PhD)** in recognition of outstanding academic performance , remarkable research contributions, and positive engagement in the academic community during the study at The Hong Kong University of Science and Technology(Guangzhou).

@@ -216,25 +216,20 @@
     {% capture link %}https://www.zotero.org/{{ site.zotero_username }}{% endcapture %}
     {% assign sameaslinks = sameaslinks | push: link %}
   {% endif %}
-  {% if sameaslinks != blank %}
-    {% assign sameaslinks = sameaslinks | split: '' %}
-  {% endif %}
-
   <script type="application/ld+json">
     {
         "author":
         {
             "@type": "Person",
-            "name": "{{ author_name }}"
+            "name": {{ author_name | jsonify }},
+            "url": {{ site.url | jsonify }}{% if sameaslinks != blank %},
+            "sameAs": {{ sameaslinks | jsonify }}{% endif %}
         },
-        "url": "{{ page.url | prepend: site.baseurl | prepend: site.url }}",
-        "@type": "{% if is_blog_post %}BlogPosting{% else %}WebSite{% endif %}",
-        "description": "{% if page.description %}{{ page.description }}{% else if site.description %}{{ site.description }}{% endif %}",
-        "headline": "{% if page.title %}{{ page.title }}{% else %}{{ site.title }}{% endif %}",
-        {% if sameaslinks != blank %}
-        "sameAs": {{ sameaslinks }},
-        {% endif %}
-        "name": "{{ author_name }}",
+        "url": {{ page.url | prepend: site.baseurl | prepend: site.url | jsonify }},
+        "@type": "{% if is_blog_post %}BlogPosting{% elsif page.url == '/' %}ProfilePage{% else %}WebPage{% endif %}",
+        "description": {% if page.description %}{{ page.description | strip_html | strip_newlines | jsonify }}{% else %}{{ site.description | strip_html | strip_newlines | jsonify }}{% endif %},
+        "headline": {% if page.title and page.title != 'blank' %}{{ page.title | jsonify }}{% else %}{{ author_name | jsonify }}{% endif %},
+        "name": {% if page.title and page.title != 'blank' %}{{ page.title | jsonify }}{% else %}{{ author_name | jsonify }}{% endif %},
         "@context": "https://schema.org"
     }
   </script>
