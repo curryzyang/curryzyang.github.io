@@ -19,7 +19,7 @@ social: true # includes social icons at the bottom of the page
 announcements:
   enabled: true # includes a list of news items
   scrollable: true # adds a vertical scroll bar if there are more than 3 news items
-  limit: 8 # leave blank to include all the news in the `_news` folder
+  limit:  # leave blank to include all the news in the `_news` folder
 
 # latest_posts:
 #   enabled: true
@@ -33,9 +33,6 @@ Prior to my time at CityU, I obtained my Ph.D. degree in 2026 in Intelligent Tra
 My research interests lie in the **boundary control** of partial differential equations (PDEs) and the combination of learning-based control methods with PDEs, particularly in the application of **intelligent transportation systems**. I focus on designing the robust controller for PDEs with Markov-jumping parameters and incorporating **neural operators** to accelerate the implementation of control methods with theoretical guarantees.
 
 During my Ph.D. studies, I worked closely with Prof. [Jean Auriol](https://l2s.centralesupelec.fr/u/auriol-jean/) (CNRS) on the stabilization of PDEs with Markov-jumping parameters, we also developed the neural operators (NO)-based backstepping controller to stabilize the stochastic PDEs.
-
-Here is my full **[CV](/assets/pdf/Yihuai_CV.pdf)**.
-
 
 <!-- Put your address / P.O. box / other info right below your picture. You can also disable any of these elements by editing `profile` property of the YAML header of your `_pages/about.md`. Edit `_bibliography/papers.bib` and Jekyll will render your [publications page](/al-folio/publications/) automatically. -->
 

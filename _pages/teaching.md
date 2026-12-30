@@ -14,7 +14,7 @@ nav_order: 6
 Project: Robust Stabilization of Linear Markov-Jumping Hyperbolic PDEs with Boundary Input Delay (Paper submitted to IEEE TAC)
 
 - **Ziming Wang** (Mphil student, HKUST(GZ)), Aug 2024 - May 2025  
-Project: Adaptive Event-Triggered Formation Control of Autonomous Vehicles (Paper submitted to T-ITS)
+Project: Adaptive Event-Triggered Formation Control of Autonomous Vehicles (Published in IEEE T-ITS)
 
 - **Kaijing Lv** (Visiting PhD student, Beijing Institute of Technology), Mar 2024 - Sep 2024  
 Project: Neural Operators for Adaptive Control of Freeway Traffic (Paper published on Automatica)
